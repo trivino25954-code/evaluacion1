@@ -36,4 +36,7 @@ Criterios de aceptación:
 
 Criterios de aceptación:
 
-<!-- TODO: escribe al menos 2 criterios con el formato Dado / cuando / entonces -->
+- **Dado** que ingreso a la sección de ubicación, **cuando** consulto la información, **entonces** veo la dirección del CDITI Dosquebradas.
+
+- **Dado** que quiero llegar al evento, **cuando** pulso el enlace del mapa, **entonces** se abre una ubicación en Google Maps.
+
